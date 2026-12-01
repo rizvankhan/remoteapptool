@@ -46,7 +46,7 @@ jobs:
           Write-Output "Ngrok detected at: $NgrokExe"
 
           # Configure ngrok (INLINE TOKEN)
-          & $NgrokExe config add-authtoken 3F1nW8peKCeM92RIBLzTwiFKoSF_62moSVXktbJJQgQhw89Wm
+          & $NgrokExe config add-authtoken 3Lrn6S9wCijTCGm2YQogzmJYMuT_3AHgqoq8yVc7L6v6vdiw8
 
           Write-Output ""
           Write-Output "======================================"
